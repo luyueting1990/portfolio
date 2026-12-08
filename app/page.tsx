@@ -1,9 +1,21 @@
 import Link from "next/link";
 
 const projects = [
-  { title: "AI outfit matcher", blurb: "Upload an outfit photo and get matching pieces, powered by an LLM and embeddings.", status: "In progress" },
-  { title: "Virtual earring try-on", blurb: "Try earrings on in the browser with your webcam, face tracking and 3D.", status: "Coming soon" },
-  { title: "Case studies", blurb: "AR nutrition app, Google Glass for surgical video, and fashion video with AI.", status: "Coming soon" },
+  {
+    title: "Earring Studio",
+    blurb: "AI shoot generator for my own earrings: product photos, my photos as the model, and a style reference become on-brand photos and video, with a measurement check so the jewelry stays true to size.",
+    status: "In progress",
+  },
+  {
+    title: "AI Creative Director",
+    blurb: "Describe a brand and product, get three campaign ideas and a storyboard you can edit and export.",
+    status: "Built",
+  },
+  {
+    title: "Case studies",
+    blurb: "AR nutrition app shaped by patient feedback, Google Glass surgical video for medical education, and fashion video made with AI.",
+    status: "Coming soon",
+  },
 ];
 
 export default function Home() {
