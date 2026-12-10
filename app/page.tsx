@@ -2,9 +2,9 @@ import Link from "next/link";
 
 const projects = [
   {
-    title: "Earring Studio",
-    blurb: "AI shoot generator for my own earrings: product photos, my photos as the model, and a style reference become on-brand photos and video, with a measurement check so the jewelry stays true to size.",
-    status: "In progress",
+    title: "Never Post Boring",
+    blurb: "AI content studio for jewelry brands, live at neverpostboring.vercel.app. Product photos become on-brand photos and 8-second mini-movie Reels, following trends picked by AI, with checks that keep the real jewelry unchanged.",
+    status: "Live",
   },
   {
     title: "AI Creative Director",
