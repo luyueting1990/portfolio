@@ -99,7 +99,8 @@ img{display:block;width:100%;height:auto;border-radius:10px}
 <style>
 .npb{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,360px);grid-template-rows:1fr auto auto 1fr;column-gap:96px}
 .npb video{grid-column:2;grid-row:1/-1;display:block;width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:14px;cursor:pointer}
-.npb header{grid-column:1;grid-row:2;max-width:600px}
+.npb header{grid-column:1;grid-row:2;max-width:700px}
+.npb .lead>span{display:block}.npb .nb{white-space:nowrap}
 .npb .more{grid-column:1;grid-row:3;max-width:600px}
 .npb h2{font-size:clamp(34px,4.6vw,48px)}
 .npb .lead{margin:20px 0 0;font-size:clamp(21px,2.2vw,26px);line-height:1.4;text-wrap:pretty}
@@ -112,7 +113,7 @@ img{display:block;width:100%;height:auto;border-radius:10px}
   <div class="wrap npb">
     <header>
       <div class="eye">01 · AI product · live</div><h2>Never Post Boring</h2>
-      <p class="lead">AI photos and Reels for jewelry brands. In close-ups, you see the real piece, not an AI copy.</p>
+      <p class="lead">AI photos and Reels for jewelry brands. <span>In <span class="nb">close-ups</span>, you see the real piece, not an AI copy.</span></p>
     </header>
     <video src="npb-reel.mp4" poster="npb-reel.jpg" autoplay muted loop playsinline onclick="this.paused?this.play():this.pause()" aria-label="A Reel made from a reference video: a hand holds a red rose next to a model, and the rose turns into a rose earring"></video>
     <div class="more">
