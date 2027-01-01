@@ -96,45 +96,62 @@ img{display:block;width:100%;height:auto;border-radius:10px}
 @media(max-width:820px){.grid{grid-template-columns:1fr}.two{grid-template-columns:1fr}}
 </style>
 
+<style>
+.proofhead{font-size:24px;margin-top:40px}
+.proof{display:grid;grid-template-columns:repeat(4,minmax(0,1fr)) minmax(0,1.72fr);gap:12px;margin-top:14px}
+.proof figure{margin:0;display:flex;flex-direction:column;gap:8px}
+.proof .ba{position:relative}
+.proof .ba span{position:absolute;left:8px;top:8px;font-size:12px;line-height:1;font-weight:600;padding:6px 9px;border-radius:999px;background:rgba(255,255,255,.92);color:#141414}
+.proof img{aspect-ratio:2/3;object-fit:cover}
+.proof video{display:block;width:100%;flex:1 1 0;min-height:0;object-fit:cover;border-radius:10px;background:#141210;cursor:pointer}
+.proof figcaption{font-size:14px;opacity:.85}
+@media(max-width:820px){.proof{grid-template-columns:1fr 1fr;row-gap:20px}.proof .film{grid-column:1/-1}.proof video{flex:none;aspect-ratio:9/16;max-height:none}}
+</style>
 <section class="proj cob" id="never-post-boring">
   <div class="wrap">
     <div class="head">
       <div>
         <div class="eye">01 · AI product · live</div><h2>Never Post Boring</h2>
-        <p>An AI content studio for jewelry brands: paste a product link and get on-brand photos and 8-second Reels, with the real piece, no photo shoot.</p>
+        <p>An AI content studio for jewelry brands: paste a product link and get photos and short Reels of the real piece on a new model, with no photo shoot.</p>
       </div>
       <div class="links">
         <a class="go" href="https://neverpostboring.vercel.app">Open the app</a>
         <a href="https://github.com/luyueting1990/jewelry-creator-studio">Code</a>
       </div>
     </div>
-    <div class="shot"><img src="npb-cobalt.jpg" alt="Never Post Boring studio with a generated jewelry photo in a cobalt look"></div>
+    <div class="shot"><img src="npb-cobalt.jpg" alt="Frames from a cobalt-blue Reel made with Never Post Boring"></div>
     <div class="grid">
       <div>
         <h3>What it does</h3>
-        <p>Imports a product's photos from its link, writes a shot brief, then makes photos or a short Reel. A reference Reel can be uploaded: the app reads it beat by beat into an editable shot list.</p>
-        <p>Two approval stops keep costs down: the brand confirms the prompt, then the stills, before anything is filmed.</p>
+        <p>Reads every photo behind a product link, then makes photos or a short Reel. Upload a Reel you like and the app turns it into a shot list you can edit, with your own model, background and color mood.</p>
+        <p>The brand approves the prompt, then the pictures, before anything is filmed. Afterwards it can fix one scene in plain words and leave the rest alone.</p>
       </div>
       <div>
         <h3>Hard problems</h3>
         <ul>
-          <li>Keeping the jewelry true: the app reads how a piece is worn from the photos, the brand confirms it, and each image is checked against the product and redrawn if it drifts.</li>
-          <li>Honest trend reading: only uploaded videos are watched; links that only share a cover image are labeled as such.</li>
-          <li>Cost control: free-tier models for text, paid models only for pictures and video, and every result saved as it's made.</li>
+          <li><strong>Keeping the jewelry exact.</strong> Image models redraw a product and change its details. In close-ups, the AI only makes the model and the scene. The app then places the real piece from the shop photo on top, sized and turned to fit the body.</li>
+          <li><strong>Moving without redrawing.</strong> AI filming draws every frame again. For close-ups, only the camera moves over the finished picture, and the video is made free in the browser.</li>
+          <li><strong>Copying a Reel’s rhythm.</strong> Cuts and camera shake are measured from the video itself, not guessed by AI.</li>
+          <li><strong>Keeping costs low.</strong> Free models do the reading. Paid models are used only for pictures and filming.</li>
         </ul>
       </div>
       <div>
         <h3>My role and stack</h3>
         <p>Solo: product, design and full-stack build.</p>
-        <div class="stack"><span>Next.js 16</span><span>React 19</span><span>Tailwind</span><span>Supabase</span><span>Stripe</span><span>Gemini</span><span>fal.ai (Kling, Nano Banana)</span><span>ffmpeg.wasm</span><span>Vercel</span></div>
+        <div class="stack"><span>Next.js 16</span><span>React 19</span><span>Tailwind</span><span>Supabase</span><span>Stripe</span><span>Gemini</span><span>fal.ai (Nano Banana Pro, SAM 3, HappyWan)</span><span>ffmpeg.wasm</span><span>Vercel</span></div>
       </div>
     </div>
-    <div class="two">
-      <div><img loading="lazy" src="npb-stills.jpg" alt="Approved stills for a Reel"><div class="cap">Stills the brand approves before filming.</div></div>
-      <div><img loading="lazy" src="npb-closeup.jpg" alt="Model close-up wearing a rose earring with a silver stem"><div class="cap">An AI close-up still made in the app from a product link.</div></div>
+    <h3 class="proofhead">Same piece, new model</h3>
+    <div class="proof">
+      <figure><div class="ba"><span>Shop photo</span><img loading="lazy" width="480" height="720" src="npb-earrings-photo.jpg" alt="Shop photo of the pink tulip earring"></div><div class="ba"><span>From the app</span><img loading="lazy" width="480" height="720" src="npb-earrings-made.jpg" alt="The same pink tulip earring on a new model, made with the app"></div><figcaption>Earrings</figcaption></figure>
+      <figure><div class="ba"><span>Shop photo</span><img loading="lazy" width="480" height="720" src="npb-ring-photo.jpg" alt="Shop photo of the strawberry ring"></div><div class="ba"><span>From the app</span><img loading="lazy" width="480" height="720" src="npb-ring-made.jpg" alt="The same strawberry ring on a new model, made with the app"></div><figcaption>Ring</figcaption></figure>
+      <figure><div class="ba"><span>Shop photo</span><img loading="lazy" width="480" height="720" src="npb-bracelet-photo.jpg" alt="Shop photo of the lilac rose bracelet"></div><div class="ba"><span>From the app</span><img loading="lazy" width="480" height="720" src="npb-bracelet-made.jpg" alt="The same lilac rose bracelet on a new model, made with the app"></div><figcaption>Bracelet</figcaption></figure>
+      <figure><div class="ba"><span>Shop photo</span><img loading="lazy" width="480" height="720" src="npb-necklace-photo.jpg" alt="Shop photo of the gold pendant necklace"></div><div class="ba"><span>From the app</span><img loading="lazy" width="480" height="720" src="npb-necklace-made.jpg" alt="The same gold pendant necklace on a new model, made with the app"></div><figcaption>Necklace</figcaption></figure>
+      <figure class="film"><video src="npb-camera.mp4" poster="npb-camera.jpg" autoplay muted loop playsinline onclick="this.paused?this.play():this.pause()" aria-label="Close-ups of a necklace and a bracelet where only the camera moves"></video><figcaption>Video: only the camera moves.</figcaption></figure>
     </div>
   </div>
 </section>
+<script>if(matchMedia("(prefers-reduced-motion:reduce)").matches)document.querySelectorAll(".proof video").forEach(function(v){v.removeAttribute("autoplay");v.pause()})</script>
 
 <section class="proj noir" id="never-fit-boring">
   <div class="wrap">
