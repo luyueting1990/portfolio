@@ -97,56 +97,31 @@ img{display:block;width:100%;height:auto;border-radius:10px}
 </style>
 
 <style>
-.npb{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:48px;align-items:center}
-.npb figure{margin:0}
-.npb video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:14px;box-shadow:0 20px 50px rgba(0,0,0,.25);cursor:pointer}
-.npb figcaption{font-size:14px;opacity:.85;margin-top:8px}
-.npb h3{font-size:clamp(26px,3vw,36px);max-width:16em}
-.npb ul{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:10px;font-size:17px}
-.npb .row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:center}
-.npb .same{display:grid;grid-template-columns:150px 150px;gap:8px}
-.npb .same div{position:relative}
-.npb .same img{aspect-ratio:3/4;object-fit:cover}
-.npb .same span{position:absolute;left:6px;top:6px;font-size:12px;line-height:1;font-weight:600;padding:5px 8px;border-radius:999px;background:rgba(255,255,255,.92);color:#141414}
-.npb dl{display:grid;grid-template-columns:auto 1fr;gap:8px 20px;margin:32px 0 0;padding-top:24px;border-top:1px solid rgba(255,255,255,.3);font-size:16px}
-.npb dt{opacity:.75}.npb dd{margin:0}
-@media(max-width:1000px){.npb .row{grid-template-columns:1fr}}
-@media(max-width:820px){.npb{grid-template-columns:1fr;gap:28px}.npb .same{grid-template-columns:1fr 1fr}}
+.npb{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,360px);grid-template-rows:1fr auto auto 1fr;column-gap:96px}
+.npb video{grid-column:2;grid-row:1/-1;display:block;width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:14px;cursor:pointer}
+.npb header{grid-column:1;grid-row:2;max-width:600px}
+.npb .more{grid-column:1;grid-row:3;max-width:600px}
+.npb h2{font-size:clamp(34px,4.6vw,48px)}
+.npb .lead{margin:20px 0 0;font-size:clamp(21px,2.2vw,26px);line-height:1.4;text-wrap:pretty}
+.npb .more p{margin:20px 0 0;font-size:17px;line-height:1.6;opacity:.9}
+.npb .links{margin-top:28px}
+.npb .more .built{margin-top:44px;font-size:15px;opacity:.75}
+@media(max-width:820px){.npb{display:flex;flex-direction:column}.npb video{margin-top:28px}.npb .more p:first-child{margin-top:24px}}
 </style>
 <section class="proj cob" id="never-post-boring">
-  <div class="wrap">
-    <div class="head">
-      <div>
-        <div class="eye">01 · AI product · live</div><h2>Never Post Boring</h2>
-        <p>An AI content studio for jewelry brands: a product link in, photos and Reels out, with no photo shoot.</p>
-      </div>
+  <div class="wrap npb">
+    <header>
+      <div class="eye">01 · AI product · live</div><h2>Never Post Boring</h2>
+      <p class="lead">AI photos and Reels for jewelry brands. In close-ups, you see the real piece, not an AI copy.</p>
+    </header>
+    <video src="npb-reel.mp4" poster="npb-reel.jpg" autoplay muted loop playsinline onclick="this.paused?this.play():this.pause()" aria-label="A Reel made from a reference video: a hand holds a red rose next to a model, and the rose turns into a rose earring"></video>
+    <div class="more">
+      <p>Let AI direct the video, or follow a reference video, like this Reel. You approve the pictures before filming.</p>
       <div class="links">
         <a class="go" href="https://neverpostboring.vercel.app">Open the app</a>
         <a href="https://github.com/luyueting1990/jewelry-creator-studio">Code</a>
       </div>
-    </div>
-    <div class="npb">
-      <figure><video src="npb-reel.mp4" poster="npb-reel.jpg" autoplay muted loop playsinline onclick="this.paused?this.play():this.pause()" aria-label="A Reel made from a reference video: a hand holds a red rose next to a model, and the rose turns into a rose earring"></video><figcaption>Made from a reference video: the rose turns into the earring</figcaption></figure>
-      <div>
-        <div class="row">
-          <div>
-            <h3>AI usually redraws jewelry and gets it wrong. This app keeps the real piece.</h3>
-            <ul>
-              <li><strong>Two ways to make a video:</strong> let AI direct it, or follow a reference video.</li>
-              <li><strong>Real jewelry:</strong> close-ups use the piece from the shop photo.</li>
-              <li><strong>You decide:</strong> edit the shots and approve the pictures before filming.</li>
-            </ul>
-          </div>
-          <div class="same"><div><span>Shop photo</span><img loading="lazy" width="480" height="720" src="npb-earrings-photo.jpg" alt="Shop photo of a pink tulip earring"></div><div><span>From the app</span><img loading="lazy" width="480" height="720" src="npb-earrings-made.jpg" alt="The same tulip earring on a new model, made with the app"></div></div>
-        </div>
-        <dl>
-          <dt>Reading</dt><dd>Gemini</dd>
-          <dt>Pictures</dt><dd>Nano Banana Pro, SAM 3</dd>
-          <dt>Video</dt><dd>Kling, HappyWan, ffmpeg.wasm</dd>
-          <dt>App</dt><dd>Next.js, React, Supabase, Stripe, Vercel</dd>
-          <dt>My role</dt><dd>Solo: product, design and full-stack build</dd>
-        </dl>
-      </div>
+      <p class="built">Designed and built solo with Next.js, React, Supabase, Stripe, Gemini, Nano Banana Pro, SAM 3, Kling, HappyWan and ffmpeg.wasm.</p>
     </div>
   </div>
 </section>
